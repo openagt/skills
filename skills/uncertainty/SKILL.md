@@ -30,7 +30,7 @@ A plan you write or post, and a pull request's body, say the uncertainty with it
 1. <a choice>:
    - 👉 `1A` <the option you recommend> **(recommended)**: <why>
      - [If any]⚠️  Regression: <what worked before and gets worse, and for whom>
-   - ⚪ `1B` <another option>: <what speaks against it>
+   - `1B` <another option>: <what speaks against it>
    - [If any]❓ <what you couldn't find out or try>: <why it stays uncertain>
 
 [If uncertainty is above 1] Reply `ok` to agree with the 👉 options, and list any options you want instead e.g. `ok 1B` (the rest is agreed).
